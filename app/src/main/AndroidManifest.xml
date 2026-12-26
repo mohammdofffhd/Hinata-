@@ -4,8 +4,8 @@
     <application
         android:allowBackup="false"
         android:label="عيد ميلاد سعيد غزلان🌷"
-        android:icon="@drawable/ic_hinata_launcher"
-        android:roundIcon="@drawable/ic_hinata_launcher"
+        android:icon="@drawable/ic_hinata_art"
+        android:roundIcon="@drawable/ic_hinata_art"
         android:theme="@style/AppTheme"
         android:usesCleartextTraffic="false"
         android:hardwareAccelerated="true"
