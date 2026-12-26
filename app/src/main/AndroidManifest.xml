@@ -3,7 +3,9 @@
     <uses-permission android:name="android.permission.INTERNET" />
     <application
         android:allowBackup="false"
-        android:label="هدية غزلان"
+        android:label="عيد ميلاد سعيد غزلان🌷"
+        android:icon="@drawable/ic_hinata_launcher"
+        android:roundIcon="@drawable/ic_hinata_launcher"
         android:theme="@style/AppTheme"
         android:usesCleartextTraffic="false"
         android:hardwareAccelerated="true"
